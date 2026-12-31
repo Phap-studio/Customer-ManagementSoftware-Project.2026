@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.tvp.quanly",
+        "sha256_cert_fingerprints": ["86:72:19:5D:B1:3C:21:BA:43:87:98:5D:2E:21:1A:F5:8F:7F:AB:99:3F:DD:B0:28:C8:D5:72:EB:31:F9:A9:28"]
+      }
+    }]
